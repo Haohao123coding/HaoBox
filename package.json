@@ -1,0 +1,19 @@
+{
+    "name": "haobox",
+    "version": "1.0.0",
+    "description": "Haohao123coding's java(jar) launcher",
+    "keywords": [
+        "java_launcher"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "github:Haohao123coding/HaoBox"
+    },
+    "license": "MIT",
+    "author": "Haohao123coding",
+    "type": "commonjs",
+    "main": "src/main.js",
+    "scripts": {
+        "test": "echo NO_TEST"
+    }
+}
