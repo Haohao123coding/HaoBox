@@ -1,0 +1,120 @@
+:root{
+    --primary-color: #4271ff;
+}
+
+body{
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background: #333;
+    text-align: center;
+    padding: 20px 0 0;
+}
+
+h1{
+    color: var(--primary-color);
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+}
+
+h2{
+    color: #ddd;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+h3{
+    color: #ccc;
+    margin: 20px auto;
+}
+
+.jar-item-container{
+    background-color: #252525f0;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    margin: 0 auto; /* 水平居中 */
+    padding: 40px 100px 40px;
+    max-width: 1200px;
+}
+
+.jar-item{
+    display: flex;
+    align-items: center;
+    max-width: 1000px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: #333;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+.item-icon{
+    display: inline-block;
+    margin-left: 30px;
+}
+
+.item-name-container{
+    display: inline-block;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.item-name-container h4{
+    color: var(--primary-color);
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.item-name-container p{
+    color: #ccc;
+    margin: 5px 0;
+}
+
+.btn-download, .btn-launch, .btn-download-unavailable, .btn-launch-unavailable{
+    color: #eee;
+    font-size: 16px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: inline-block;
+    min-width: 120px;
+    height: 30px;
+    margin-left: 6px;
+    margin-right: 6px;
+    border-radius: 5px;
+    transition: all 0.1s ease;
+    line-height: 0px;
+    font-weight: 700;
+    border: none;
+}
+
+.btn-launch{
+    background-color: var(--primary-color);
+}
+
+.btn-download{
+    background-color: #0000;
+    box-shadow: inset 0 0 0 2px #fff;
+    margin-right: 30px;
+}
+
+.btn-launch-unavailable{
+    background-color: #666;
+    cursor: not-allowed;
+}
+
+.btn-download-unavailable{
+    color: #888;
+    cursor: not-allowed;
+    background-color: #0000;
+    box-shadow: inset 0 0 0 2px #fff;
+    margin-right: 30px;
+}
+
+.btn-launch:hover, .btn-launch:active{
+    background-color: #3a47ff;
+}
+
+.btn-download:hover, .btn-download:active{
+    box-shadow: inset 0 0 0 3px #fff;
+}

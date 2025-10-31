@@ -1,0 +1,11 @@
+{
+    "jars": [
+        {
+            "name": "testJar",
+            "repo": "github:Haohao123coding/testJar",
+            "local_path": "D:/haobox_jars/testJar.jar",
+            "description": "This is a test jar file.",
+            "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\"> <rect x=\"0\" y=\"0\" width=\"64\" height=\"64\" rx = \"8\"fill=\"#AF5050\" /> </svg>"
+        }
+    ]
+}

@@ -14,7 +14,8 @@
     "type": "commonjs",
     "main": "src/main.js",
     "scripts": {
-        "test": "echo NO_TEST"
+        "test": "echo NO_TEST",
+        "start": "electron ."
     },
     "devDependencies": {
         "electron": "^38.3.0"
